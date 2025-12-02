@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Dataset (большие файлы!)
+dataset/
+dataset_old/
+dataset_new/
+
+# Models (тяжелые!)
+*.h5
+*.keras
+finger_model.h5
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results (опционально)
+training_history.png
+confusion_matrix.png
